@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    background:
+        radial-gradient(circle at 50% 20%, #164b42, #071b24 65%, #030d16);
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 48px);
+    color: #ffe7a0;
+    text-shadow: 0 0 15px #e8b84c;
+    margin-bottom: 8px;
+}
+
+body > p {
+    color: #cbdedb;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+button {
+    border: 1px solid #d8b66b;
+    border-radius: 30px;
+    padding: 12px 19px;
+    background: linear-gradient(135deg, #b72f42, #771c32);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .25s;
+    box-shadow: 0 5px 15px #0005;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #e2b85c, #b78b38);
+    color: #17251e;
+}
+
+.tree {
+    position: relative;
+    margin: 30px auto 10px;
+    width: 340px;
+    padding: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #1e6047aa, transparent 70%);
+    animation: treeGlow 3s infinite alternate;
+}
+
+.star {
+    font-size: 55px;
+    animation: sparkle 1.5s infinite alternate;
+}
+
+.layer {
+    font-size: 230px;
+    line-height: 1.2;
+}
+
+.trunk {
+    font-size: 35px;
+}
+
+.decoration {
+    display: inline-block;
+    font-size: 38px;
+    margin: 12px;
+    animation: sparkle 1s infinite alternate;
+    filter: drop-shadow(0 0 8px gold);
+}
+
+#message {
+    color: #ffdf87;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+@keyframes sparkle {
+    from { transform: scale(.9); opacity: .7; }
+    to { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes treeGlow {
+    from { filter: drop-shadow(0 0 5px #1caa70); }
+    to { filter: drop-shadow(0 0 25px #44f5a2); }
+}
+
+@media(max-width: 480px) {
+    .tree { width: 220px; }
+    .layer { font-size: 125px; }
+    button { padding: 11px 14px; }
+}
+@keyframes snowfall {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+.tree {
+    position: relative;
+}
+
+#treeDecorations {
+    position: absolute;
+    top: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 48%;
+    height: 240px;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.tree-ornament {
+    position: absolute;
+    font-size: 25px;
+    cursor: pointer;
+    pointer-events: auto;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 0 7px gold);
+    animation: sparkle 1s infinite alternate;
+}

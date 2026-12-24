@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b24">
+<title>Christmas Magic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Christmas Magic ✨</h1>
+    <p>Create your own magical Christmas tree</p>
+</header>
+
+<main>
+    <section class="tree" id="tree">
+    <div class="star">⭐</div>
+    <div class="layer">🎄</div>
+    <div class="trunk">🪵</div>
+    <div id="treeDecorations"></div>
+</section>
+
+    <section class="controls">
+        <h2>Decorate your tree</h2>
+
+        <button onclick="addDecoration('🔴')">🔴 Ball</button>
+        <button onclick="addDecoration('⭐')">⭐ Star</button>
+        <button onclick="addDecoration('🔔')">🔔 Bell</button>
+        <button onclick="addDecoration('🎀')">🎀 Ribbon</button>
+        <h2>Choose decoration colour</h2>
+        <input type="color" id="colorPicker" value="#ff0000">
+        <button onclick="addColoredBall()">Add Colourful Ball</button>
+
+        <h2>Magic controls</h2>
+
+        <button onclick="toggleLights()">💡 Lights ON/OFF</button>
+        <button onclick="changeTree()">🌲 Change Tree</button>
+        <button onclick="resetTree()">↩ Reset Tree</button>
+        <button onclick="toggleMusic()">🎵 Play / Pause Music</button>
+    </section>
+
+    <div id="decorations"></div>
+
+    <footer>
+        <h2>Merry Christmas! 🎅</h2>
+        <p>Made with ❤️ and Christmas magic</p>
+    </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
